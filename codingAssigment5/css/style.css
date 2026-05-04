@@ -1,0 +1,36 @@
+body {
+  background-color: green;
+  color: rgb(20, 19, 18);
+  font-family: "Josefin Sans", sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "Berkshire Swash", sans-serif;
+  color: rgb(167, 16, 6);
+  text-shadow: 3px 3px 3px black;
+  font-style: oblique;
+}
+
+p {
+  color: rgb(10, 10, 0);
+}
+
+li {
+  color: rgb(0, 5, 5);
+}
+
+/* Example styling for other elements */
+ul, ol, span, figure, input, fieldset {
+  color: rgb(7, 8, 8);
+}
+* {box-sizing: border-box;}
+[Class*="col"] {float:left;}
+ .row::after{
+       Content :"";
+      Clear:both;
+       display: block;
+       color:black;
+        }
+
+
+
